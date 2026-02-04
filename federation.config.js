@@ -3,9 +3,10 @@ const { withNativeFederation, shareAll } = require('@angular-architects/native-f
 module.exports = withNativeFederation({
   name: 'native-ng',
 
-  remotes: {
-    customer: 'http://localhost:4201/remoteEntry.json',
-  },
+  // no need here loaded in initFederation in main.ts file
+  // remotes: {
+  //   customer: 'http://localhost:4201/remoteEntry.json',
+  // },
 
   shared: {
     ...shareAll({ singleton: true, strictVersion: true, requiredVersion: 'auto' }),
